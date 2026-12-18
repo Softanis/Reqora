@@ -1,0 +1,17 @@
+node_modules/
+dist/
+build/*
+!build/icon.png
+!build/icon.ico
+*.db
+*.db-journal
+.env
+.env.local
+.DS_Store
+Thumbs.db
+*.log
+coverage/
+.vite/
+electron/dist/
+release/
+*.tsbuildinfo
